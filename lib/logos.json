@@ -1,0 +1,82 @@
+{
+ "Emaar Misr": {
+  "src": "/logos/emaar-misr.svg",
+  "bg": "#fff"
+ },
+ "Sodic": {
+  "src": "/logos/sodic.svg",
+  "bg": "#fff"
+ },
+ "Palm Hills": {
+  "src": "/logos/palm-hills.svg",
+  "bg": "#fff"
+ },
+ "Mountain View": {
+  "src": "/logos/mountain-view.webp",
+  "bg": "#14232b"
+ },
+ "Ora Developers": {
+  "src": "/logos/ora-developers.webp",
+  "bg": "#fff"
+ },
+ "Madinet Masr": {
+  "src": "/logos/madinet-masr.webp",
+  "bg": "#fff"
+ },
+ "Tatweer Misr": {
+  "src": "/logos/tatweer-misr.svg",
+  "bg": "#14232b"
+ },
+ "Hyde Park Developments": {
+  "src": "/logos/hyde-park-developments.webp",
+  "bg": "#fff"
+ },
+ "La Vista Developments": {
+  "src": "/logos/la-vista-developments.webp",
+  "bg": "#14232b"
+ },
+ "Misr Italia": {
+  "src": "/logos/misr-italia.svg",
+  "bg": "#fff"
+ },
+ "Al Ahly Sabbour Developments": {
+  "src": "/logos/al-ahly-sabbour-developments.svg",
+  "bg": "#fff"
+ },
+ "Orascom Development": {
+  "src": "/logos/orascom-development.webp",
+  "bg": "#fff"
+ },
+ "MARAKEZ": {
+  "src": "/logos/marakez.svg",
+  "bg": "#fff"
+ },
+ "Madaar": {
+  "src": "/logos/madaar.svg",
+  "bg": "#fff"
+ },
+ "MODON Ras El Hekma": {
+  "src": "/logos/modon-ras-el-hekma.webp",
+  "bg": "#fff"
+ },
+ "Qatari Diar": {
+  "src": "/logos/qatari-diar.svg",
+  "bg": "#fff"
+ },
+ "City Edge": {
+  "src": "/logos/city-edge.svg",
+  "bg": "#fff"
+ },
+ "G Developments": {
+  "src": "/logos/g-developments.webp",
+  "bg": "#14232b"
+ },
+ "Dorra Group": {
+  "src": "/logos/dorra-group.webp",
+  "bg": "#000"
+ },
+ "Waterway Developments": {
+  "src": "/logos/waterway-developments.svg",
+  "bg": "#0d3b2e"
+ }
+}
